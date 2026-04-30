@@ -2,6 +2,8 @@
 
 这是一个受 [watchOS Simple](https://www.screensaversplanet.com/screensavers/apple-watch-926/) 表盘启发的本地网页屏保页面，可以配合 WebViewScreenSaver 使用。项目本身只是静态文件，不需要 Xcode、编译步骤或额外依赖。
 
+在线预览：https://mrseawave.github.io/mac-watch-os/
+
 ## 文件说明
 
 - `index.html`：页面结构
